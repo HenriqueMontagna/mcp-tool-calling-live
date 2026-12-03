@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "suporte-pedidos": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": ["${workspaceFolder}/02_mcp_server.py"]
+    }
+  }
+}
